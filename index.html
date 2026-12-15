@@ -375,7 +375,7 @@ const Q=[
 let a={},hist=[];
 const box=$('box');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const ENVOI=''; // adresse du script Google qui reçoit les demandes
+const ENVOI='https://script.google.com/macros/s/AKfycbxyaipp5F3X-LyS67pjylMSi_m9jaW8D_mF6rOKUQQrUzSSMd8EArKhlz_5WH-ZO16Blg/exec'; // adresse du script Google qui reçoit les demandes
 function draw(){
  const f=Q.filter(s=>!s.when||s.when(a)),i=hist.length,tot=f.length+1;
  const top=`<div class="bar"><span style="width:${Math.round((i+1)/tot*100)}%"></span></div><div class="top"><span>Étape ${i+1} sur ${tot}</span>${i?'<button class="back" id="bk" type="button">← Retour</button>':''}</div>`;
