@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Polario · Climatisation réversible à Salon-de-Provence</title>
-<meta name="description" content="Pose, entretien et dépannage de climatisation réversible à Salon-de-Provence et 35 km autour. Visite et devis gratuits, dépannage en moins de 48 h, toutes marques. 06 22 12 39 63.">
+<meta name="description" content="Pose, entretien et dépannage de climatisation réversible à Salon-de-Provence et 35 km autour. Visite et devis gratuits, dépannage en moins de 48 h, toutes marques. 06 22 12 39 63.">
 <link rel="canonical" href="https://polario.fr/">
 <meta property="og:type" content="website"><meta property="og:url" content="https://polario.fr/">
 <meta property="og:title" content="Polario · Climatisation réversible à Salon-de-Provence">
@@ -12,7 +12,7 @@
 <meta property="og:image" content="https://polario.fr/images/polario-couverture-facebook-1640x624.png">
 <meta name="theme-color" content="#073b4c">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2040%2044%22%3E%3Cpath%20d%3D%22M20%202%203%2012v20l17%2010z%22%20fill%3D%22%23ff7a2f%22/%3E%3Cpath%20d%3D%22M20%202l17%2010v20L20%2042z%22%20fill%3D%22%230891b2%22/%3E%3Cg%20stroke%3D%22%23fff%22%20stroke-width%3D%223.4%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M20%209.5v25M9.2%2015.75l21.6%2012.5M30.8%2015.75l-21.6%2012.5%22/%3E%3C/g%3E%3C/svg%3E">
-<meta name="claude:search" content="Site vitrine de Polario, climaticien à Salon-de-Provence : pose de climatisation réversible, entretien et dépannage dans un rayon de 35 km. Page claire blanche et bleu glacier avec une illustration animée de climatiseur, les types de clim, la méthode, les communes desservies, des questions fréquentes, une demande de rappel en quelques clics et un bouton pour passer en mode sombre. Ressemble à une landing page d'artisan.">
+<meta name="claude:search" content="Site vitrine de Polario, climaticien à Salon-de-Provence : pose de climatisation réversible, entretien et dépannage dans un rayon de 35 km. Page claire blanche et bleu glacier avec une illustration animée de climatiseur, les types de clim, la méthode, les communes desservies, des questions fréquentes, une demande de rappel en quelques clics et un bouton pour passer en mode sombre. Ressemble à une landing page d'artisan.">
 <script>try{const t=localStorage.getItem("polario_theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(_){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -122,7 +122,7 @@ nav .btn{min-height:44px;padding:0 18px;font-size:15px;white-space:nowrap}
 .towns{display:flex;flex-wrap:wrap;gap:10px}
 .towns span{padding:9px 15px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:15px;font-weight:600;transition:background .2s,color .2s}
 .towns span:hover{background:var(--btn);color:#fff}
-.towns span.home{background:var(--night);color:#fff;border-color:var(--night)}
+.towns span.home{background:var(--btn);color:#fff;border-color:var(--btn)}
 @media(max-width:860px){.zone{grid-template-columns:minmax(0,1fr)}}
 .faq{max-width:860px}
 .faq details{border-bottom:1px solid var(--line)}
@@ -178,6 +178,49 @@ h1.in,.lead.in{animation-name:rise;animation-duration:.6s}.d1{animation-delay:.0
 .air:nth-child(2){animation-delay:-.6s}.air:nth-child(3){animation-delay:-1.3s}.air:nth-child(4){animation-delay:-1.9s}
 .flap{transform-box:fill-box;transform-origin:50% 0;animation:flap 4s ease-in-out infinite}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* ===== Téléphone ===== */
+.more-towns{display:none}
+@media(max-width:700px){
+ .band{padding-block:52px}
+ #accueil{padding-top:22px}
+ .tag{margin-bottom:14px;font-size:13px}
+ h1{font-size:clamp(33px,9.4vw,40px);letter-spacing:-.025em}
+ h2{font-size:clamp(28px,8vw,34px)}
+ .lead{margin:14px 0 22px;font-size:17px}
+ .cta{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+ .cta .btn{width:100%;min-height:56px;font-size:17px}
+ .ok3{flex-direction:column;gap:10px;margin-top:22px}
+ .hero{gap:32px}
+ .art{aspect-ratio:4/3;border-radius:22px}
+ .chip{padding:9px 12px;border-radius:13px}.chip strong{font-size:20px}
+ .svc .more{display:inline-flex;align-items:center;min-height:44px;padding-top:4px}
+ .types{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+ .types div{padding:16px;border-radius:16px;gap:6px}
+ .types svg{height:40px;margin-bottom:2px}
+ .types h3{font-size:17px}
+ .types p{font-size:14px;line-height:1.45}
+ .types em{font-size:12px;padding:3px 8px;margin-top:auto}
+ .steps{grid-template-columns:minmax(0,1fr);gap:0}
+ .steps div{padding:0 0 26px 44px}
+ .steps div::before{top:30px;bottom:-2px;left:12px;right:auto;width:2px;height:auto}
+ .steps div:last-child::before{display:none}
+ .steps i{top:2px}
+ .big{font-size:96px;margin-top:14px}
+ .towns{gap:8px}
+ .towns span{padding:7px 13px;font-size:14px}
+ .towns:not(.all) span:nth-child(n+11){display:none}
+ .more-towns{display:inline-flex;margin-top:14px;min-height:44px;align-items:center;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:700 15px Manrope,sans-serif;cursor:pointer}
+ .faq summary{font-size:17px;padding:18px 0}
+ .ct{gap:28px}
+ .ct>div:first-child{display:contents}
+ .ct h2{order:1}.ct .lead{order:2;margin:-14px 0 0}.box{order:3;min-height:0}.ct .line{order:4}
+ .ct .line+.line{margin-top:-28px}
+ .opts button{min-height:58px;padding:14px}
+ footer .wrap{flex-direction:column;align-items:flex-start}
+ footer a{display:inline-block;padding:8px 0}
+}
+@media(max-width:360px){.types{grid-template-columns:minmax(0,1fr)}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HVACBusiness", "name": "Polario", "url": "https://polario.fr/", "telephone": "+33622123963", "image": "https://polario.fr/images/polario-profil-blanc-800.png", "logo": "https://polario.fr/images/polario-profil-blanc-800.png", "address": {"@type": "PostalAddress", "addressLocality": "Salon-de-Provence", "postalCode": "13300", "addressCountry": "FR"}, "areaServed": {"@type": "GeoCircle", "geoMidpoint": {"@type": "GeoCoordinates", "latitude": 43.6403, "longitude": 5.097}, "geoRadius": 35000}, "openingHours": "Mo-Sa 08:00-19:00", "priceRange": "€€"}</script>
 </head>
@@ -204,10 +247,10 @@ h1.in,.lead.in{animation-name:rise;animation-duration:.6s}.d1{animation-delay:.0
 <div>
 <span class="tag in"><b></b>Climaticien à Salon-de-Provence</span>
 <h1 class="in d1">Frais l'été, au chaud l'hiver. Votre clim, on s'en occupe.</h1>
-<p class="lead in d2">Charly pose votre climatisation réversible, l'entretient chaque année et la dépanne quand elle fait des siennes. À Salon et jusqu'à 35 km autour.</p>
+<p class="lead in d2">Charly pose votre climatisation réversible, l'entretient chaque année et la dépanne quand elle fait des siennes. À Salon et jusqu'à 35 km autour.</p>
 <div class="cta in d3">
 <a class="btn p" href="#contact">Être rappelé en 3 clics <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-<a class="btn g" href="tel:+33622123963">06 22 12 39 63</a>
+<a class="btn g" href="tel:+33622123963"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>06 22 12 39 63</a>
 </div>
 <ul class="ok3 in d4">
 <li>Visite et devis gratuits</li>
@@ -319,13 +362,13 @@ tool:'<path d="M14.7 6.3a4 4 0 0 0 5 5L22 14l-8 8-2.3-2.3a4 4 0 0 0-5-5L4.3 12.3
 const sv=k=>`<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ic[k]}</svg>`;
 $('svc').innerHTML=[
 ['snow','Pose de clim réversible','Elle rafraîchit l’été et chauffe l’hiver. On regarde vos pièces, on choisit la bonne puissance, on pose proprement et on vous montre comment vous en servir.','Demander une visite'],
-['leaf','Entretien annuel','Filtres, unités intérieures, groupe dehors, contrôles : une clim propre consomme moins, souffle un air sain et dure plus longtemps. Même si elle a été posée par un autre. 159 € TTC par clim, ou contrat annuel à 149 € par clim, dégressif à partir de 2 appareils.','Planifier un entretien'],
+['leaf','Entretien annuel','Filtres, unités intérieures, groupe dehors, contrôles : une clim propre consomme moins, souffle un air sain et dure plus longtemps. Même si elle a été posée par un autre. 159 € TTC par clim, ou contrat annuel à 149 € par clim, dégressif à partir de 2 appareils.','Planifier un entretien'],
 ['tool','Dépannage en moins de 48 h','Elle coule, ne refroidit plus, affiche un code ? On intervient en moins de 48 h, toutes marques, même si elle a été posée par un autre. Le prix est annoncé avant de réparer.','Signaler une panne']
 ].map(s=>`<article><span class="ico">${sv(s[0])}</span><h3>${s[1]}</h3><p>${s[2]}</p><a class="more" href="#contact">${s[3]} →</a></article>`).join('');
 
 $('brands').innerHTML=['Mitsubishi Electric','Daikin','Atlantic','Thermor','Bosch','Panasonic','Altech','Toshiba'].map(b=>`<li>${b}</li>`).join('');
 $('types').innerHTML=[
-['Murale','La plus courante : un appareil en haut du mur, un groupe dehors. Posée à partir de 1 591 € TTC (3,5 kW, jusqu’à 35 m²).','Dès 1 591 € posée','<svg viewBox="0 0 200 70"><rect x="20" y="18" width="160" height="38" rx="10" fill="#0891b2"/><rect x="30" y="44" width="140" height="6" rx="3" fill="#bff3fb"/></svg>'],
+['Murale','La plus courante : un appareil en haut du mur, un groupe dehors. Posée à partir de 1 591 € TTC (3,5 kW, jusqu’à 35 m²).','Dès 1 591 € posée','<svg viewBox="0 0 200 70"><rect x="20" y="18" width="160" height="38" rx="10" fill="#0891b2"/><rect x="30" y="44" width="140" height="6" rx="3" fill="#bff3fb"/></svg>'],
 ['Multi-split','Un seul groupe dehors pour 2 à 5 pièces, chacune réglée à part.','Prix après visite','<svg viewBox="0 0 200 70"><rect x="8" y="10" width="56" height="20" rx="6" fill="#0891b2"/><rect x="72" y="10" width="56" height="20" rx="6" fill="#0891b2"/><rect x="136" y="10" width="56" height="20" rx="6" fill="#0891b2"/><path d="M36 30v14h128V30M100 30v24" stroke="#073b4c" stroke-width="3" fill="none"/><rect x="80" y="54" width="40" height="14" rx="3" fill="#073b4c"/></svg>'],
 ['Console','Posée en bas du mur, idéale sous une fenêtre ou en mansarde.','Prix après visite','<svg viewBox="0 0 200 70"><rect x="60" y="14" width="80" height="50" rx="10" fill="#0891b2"/><rect x="70" y="24" width="60" height="5" rx="2" fill="#bff3fb"/><rect x="70" y="34" width="60" height="5" rx="2" fill="#bff3fb"/></svg>'],
 ['Gainable','Cachée dans le faux plafond : on ne voit que de discrètes grilles.','Prix après visite','<svg viewBox="0 0 200 70"><rect x="10" y="8" width="180" height="22" rx="4" fill="#d5eaf0"/><rect x="40" y="13" width="120" height="12" rx="4" fill="#0891b2"/><rect x="36" y="34" width="36" height="6" rx="2" fill="#073b4c"/><rect x="128" y="34" width="36" height="6" rx="2" fill="#073b4c"/></svg>']
@@ -347,11 +390,12 @@ $('steps').innerHTML=[
 
 const T=['Salon-de-Provence','Pélissanne','Lançon-Provence','Grans','Eyguières','Lamanon','Sénas','Alleins','Vernègues','Lambesc','La Barben','Aurons','Miramas','Saint-Chamas','Istres','Cornillon-Confoux','La Fare-les-Oliviers','Coudoux','Velaux','Berre-l’Étang','Rognac','Vitrolles','Ventabren','Éguilles','Aix-en-Provence','Rognes','Mallemort','Charleval','Martigues','Fos-sur-Mer'];
 $('towns').innerHTML=T.map((t,i)=>`<span${i?'':' class="home"'}>${t}</span>`).join('');
+$('towns').insertAdjacentHTML('afterend','<button type="button" class="more-towns" id="moret">Voir les '+T.length+' communes</button>');$('moret').onclick=function(){$('towns').classList.add('all');this.remove()};
 
 $('faqs').innerHTML=[
 ['Une clim réversible chauffe-t-elle vraiment l’hiver ?','Oui. C’est une pompe à chaleur air-air : elle prend les calories de l’air dehors pour chauffer dedans, et consomme bien moins qu’un radiateur électrique pour la même chaleur.'],
-['Combien coûte une clim posée ?','Une clim murale de 3,5 kW (jusqu’à 35 m²) est posée à partir de 1 591 € TTC, matériel, pose et mise en service compris. Pour plusieurs pièces, une console ou une gainable, le prix dépend du logement : la visite est gratuite et vous avez un prix écrit, sans engagement.'],
-['Combien coûte l’entretien ?','159 € TTC par clim, ou un contrat d’entretien annuel à 149 € TTC par clim : on vous rappelle chaque année, vous n’avez pas à y penser. Le prix baisse quand vous avez plusieurs appareils.'],
+['Combien coûte une clim posée ?','Une clim murale de 3,5 kW (jusqu’à 35 m²) est posée à partir de 1 591 € TTC, matériel, pose et mise en service compris. Pour plusieurs pièces, une console ou une gainable, le prix dépend du logement : la visite est gratuite et vous avez un prix écrit, sans engagement.'],
+['Combien coûte l’entretien ?','159 € TTC par clim, ou un contrat d’entretien annuel à 149 € TTC par clim : on vous rappelle chaque année, vous n’avez pas à y penser. Le prix baisse quand vous avez plusieurs appareils.'],
 ['Tous les combien faut-il l’entretenir ?','Une fois par an, c’est l’idéal. Une clim propre consomme moins, souffle un air sain et tombe moins en panne.'],
 ['Une clim, ça fait du bruit ?','Les appareils récents sont très silencieux à l’intérieur. Dehors, on place le groupe pour qu’il ne gêne ni vous ni vos voisins.'],
 ['Vous intervenez sur une clim posée par quelqu’un d’autre ?','Oui. Entretien et dépannage toutes marques, que la clim ait été posée par nous ou non.'],
